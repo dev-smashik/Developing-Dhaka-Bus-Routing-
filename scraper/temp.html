@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Local Bus - Dhaka TC</title>
+    <meta name="author" content="Town-Center.net info@town-center.net">
+    <meta name="description" content="Local Bus - Dhaka Town-Center">
+    <meta name="viewport" content="width=device-width, maximum-scale=5, initial-scale=1">
+    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+    <!-- up to 10% speed up for external res -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com/">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/">
+    <!-- preloading icon font is helping to speed up a little bit -->
+    <link rel="preload" href="https://www.dhakatc.com/app/template/default/assets/fonts/flaticon/Flaticon.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- non block rendering : page speed : js = polyfill for old browsers missing `preload` -->
+    <link rel="stylesheet" href="https://cdn64.thinkr.cloud/app/template/default/assets/css/core.min.css">
+    <link rel="stylesheet" href="https://cdn64.thinkr.cloud/app/template/default/assets/css/vendor_bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="https://www.dhakatc.com/auth/v1/assets/images/icon/tc150.png">
+    <link rel="apple-touch-icon" href="https://www.dhakatc.com/auth/v1/assets/images/icon/tc150.png">        
+    <link rel="manifest" href="https://www.dhakatc.com/app/template/default/assets/manifest/manifest_localbus.json">
+    <meta name="theme-color" content="#364354">
+
+    <!-- added 21 dec 22 -->
+    <link rel="stylesheet" href="https://www.dhakatc.com/app/template/default/assets/css/tc-cloud-common.css">
+    <link rel="stylesheet" href="https://www.dhakatc.com/app/template/default/assets/css/map.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-52345036-3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-52345036-3');
+    </script>
+
+    <!--<script src="https://cdn64.thinkr.cloud/app/template/default/assets/js/core.min.js"></script>-->                
+    <!-- meta -->
+    <meta property="fb:pages" content="826079484256584" />
+    <meta property="fb:app_id" property="fb:app_id" content="661256200567385"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://www.dhakatc.com/info/localbus/all"/>                
+    <meta property="og:title" content="Local Bus - Dhaka Town-Center"/>
+    <meta property="og:site_name" content="dhaka.town-center.net"/>
+    <meta property="og:description" content="Dhaka Town-Center Local Bus Services" />
+    <meta property="og:image" content="https://cdn64.thinkr.cloud/uploads/images/town-center/facebook/town-center-fb.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />            
+    <link rel="stylesheet" href="https://www.dhakatc.com/app/template/default/assets/css/main-bottom-nav.css">
+        
+    
+<!--=====================================
+            BOTTOM-NAV START
+=======================================-->
+<nav class="mobile-nav" style="z-index: 899;">
+    <div class="container">
+        <div class="mobile-group">
+            <a href="https://www.dhakatc.com/my/town" class="mobile-widget">
+                <!--<i class="fas fa-home"></i>-->
+                <!--<i class="fi fi-home fs-3"></i>-->
+                <svg width="30px" height="30px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-house-door text-gray-600 mb-2" viewBox="0 0 16 16">  
+                    <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4H2.5z"></path>
+                </svg>
+
+                <span>Home</span>
+            </a>
+            <a href="https://www.dhakatc.com/news/wave/home" class="mobile-widget">
+                <!--<i class="fas fa-list-ul fs-3"></i>-->
+                <!--<i class="fi fi-chart-up fs-3"></i>-->
+                <svg width="30px" height="30px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-newspaper text-gray-600 mb-2" viewBox="0 0 16 16">  
+                    <path d="M0 2.5A1.5 1.5 0 0 1 1.5 1h11A1.5 1.5 0 0 1 14 2.5v10.528c0 .3-.05.654-.238.972h.738a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 1 1 0v9a1.5 1.5 0 0 1-1.5 1.5H1.497A1.497 1.497 0 0 1 0 13.5v-11zM12 14c.37 0 .654-.211.853-.441.092-.106.147-.279.147-.531V2.5a.5.5 0 0 0-.5-.5h-11a.5.5 0 0 0-.5.5v11c0 .278.223.5.497.5H12z"></path>  
+                    <path d="M2 3h10v2H2V3zm0 3h4v3H2V6zm0 4h4v1H2v-1zm0 2h4v1H2v-1zm5-6h2v1H7V6zm3 0h2v1h-2V6zM7 8h2v1H7V8zm3 0h2v1h-2V8zm-3 2h2v1H7v-1zm3 0h2v1h-2v-1zm-3 2h2v1H7v-1zm3 0h2v1h-2v-1z"></path>
+                </svg>
+                <span>News</span>
+            </a>
+            <!--<a href="https://www.dhakatc.com/create/content/all" class="mobile-widget plus-btn">-->
+            <a href="https://www.dhakatc.com/login" class="mobile-widget plus-btn">
+                <i class="fas fa-plus" style="background-color: #0f8fbf;"></i>
+                <!--<i class="fi fi-plus fs-3"></i>-->
+                <!--<span>CREATE</span>-->
+            </a>
+            <a href="https://www.dhakatc.com/market/home" class="mobile-widget">
+                <!--<i class="fas fa-server"></i>-->
+                <!--<i class="fi fi-brain fs-3"></i>-->
+<!--                <svg width="30px" height="30px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-menu-button-wide text-gray-600 mb-2" viewBox="0 0 16 16">  
+                    <path d="M0 1.5A1.5 1.5 0 0 1 1.5 0h13A1.5 1.5 0 0 1 16 1.5v2A1.5 1.5 0 0 1 14.5 5h-13A1.5 1.5 0 0 1 0 3.5v-2zM1.5 1a.5.5 0 0 0-.5.5v2a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-2a.5.5 0 0 0-.5-.5h-13z"></path>  
+                    <path d="M2 2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5zm10.823.323-.396-.396A.25.25 0 0 1 12.604 2h.792a.25.25 0 0 1 .177.427l-.396.396a.25.25 0 0 1-.354 0zM0 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V8zm1 3v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2H1zm14-1V8a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2h14zM2 8.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5zm0 4a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5z"></path>
+                </svg>-->
+                
+                <svg width="30px" height="30px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-menu-button-wide text-gray-600 mb-2" viewBox="0 0 16 16">  
+                  <path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l.5 2H5V5H3.14zM6 5v2h2V5H6zm3 0v2h2V5H9zm3 0v2h1.36l.5-2H12zm1.11 3H12v2h.61l.5-2zM11 8H9v2h2V8zM8 8H6v2h2V8zM5 8H3.89l.5 2H5V8zm0 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z"></path>
+                </svg>                
+                
+                
+                <span>Market</span>
+                <!--<sup>0</sup>-->
+            </a>
+            <a href="https://www.dhakatc.com/people/all/asc" class="mobile-widget">
+                <!--<i class="fas fa-bell"></i>-->
+                <!--<i class="fi fi-bell fs-3"></i>-->
+                <svg width="30px" height="30px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-people text-gray-600 mb-2" viewBox="0 0 16 16">  
+                <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1h8zm-7.978-1A.261.261 0 0 1 7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002a.274.274 0 0 1-.014.002H7.022zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6.936 9.28a5.88 5.88 0 0 0-1.23-.247A7.35 7.35 0 0 0 5 9c-4 0-5 3-5 4 0 .667.333 1 1 1h4.216A2.238 2.238 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816zM4.92 10A5.493 5.493 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275zM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"></path>
+              </svg>
+                <span>People</span>
+                <!--<sup style="background-color: #0f8fbf;">2</sup>-->
+                <!--<sup class="bg-danger">2</sup>-->
+            </a>
+            <!--                    <a href="inbox.php" class="mobile-widget">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inbox</span>
+                                    <sup>0</sup>
+                                </a>-->
+        </div>
+    </div>
+</nav>
+<!--=====================================
+            BOTTOM-NAV END
+=======================================-->  
+</head>
+            
+	<body class="header-over">
+
+		<div id="wrapper">
+
+
+			<!-- Header -->
+			
+<header id="header" class="bg-white shadow-xs">
+
+
+				<!-- Navbar -->
+				<div class="container position-relative">
+
+					<nav class="navbar navbar-expand-lg navbar-light justify-content-lg-between justify-content-md-inherit">
+
+						<div class="align-items-start">
+
+							<!-- mobile menu button : show -->
+<!--							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+								<svg width="25" viewBox="0 0 20 20">
+									<path d="M 19.9876 1.998 L -0.0108 1.998 L -0.0108 -0.0019 L 19.9876 -0.0019 L 19.9876 1.998 Z"></path>
+									<path d="M 19.9876 7.9979 L -0.0108 7.9979 L -0.0108 5.9979 L 19.9876 5.9979 L 19.9876 7.9979 Z"></path>
+									<path d="M 19.9876 13.9977 L -0.0108 13.9977 L -0.0108 11.9978 L 19.9876 11.9978 L 19.9876 13.9977 Z"></path>
+									<path d="M 19.9876 19.9976 L -0.0108 19.9976 L -0.0108 17.9976 L 19.9876 17.9976 L 19.9876 19.9976 Z"></path>
+								</svg>
+							</button>-->
+
+						</div>
+
+
+
+
+						<!-- Menu -->
+						<div class="collapse navbar-collapse navbar-animate-fadein justify-content-center mt-3" id="navbarMainNav">
+
+
+							<!-- navbar : mobile menu -->
+							<div class="navbar-xs d-none"><!-- .sticky-top  H:\MAMP\htdocs\town-center.net\app\template\default\module\home\index.php -->
+
+								<!-- mobile menu button : close -->
+								<button class="navbar-toggler pt-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+									<svg width="20" viewBox="0 0 20 20">
+										<path d="M 20.7895 0.977 L 19.3752 -0.4364 L 10.081 8.8522 L 0.7869 -0.4364 L -0.6274 0.977 L 8.6668 10.2656 L -0.6274 19.5542 L 0.7869 20.9676 L 10.081 11.679 L 19.3752 20.9676 L 20.7895 19.5542 L 11.4953 10.2656 L 20.7895 0.977 Z"></path>
+									</svg>
+								</button>
+
+
+								<a class="navbar-brand" href="https://www.dhakatc.com/my/town">
+									<img src="https://cdn64.thinkr.cloud/uploads/images/town-center/logo6.png" width="110" height="38" alt="...">
+									<!--<img src="https://res.cloudinary.com/localtech/image/upload/v1695021782/town-center.net/town-centers/dhaka/common/Dhaka-T-C.png" width="110" height="38" alt="...">-->
+								</a>
+
+							</div>
+							<!-- /navbar : mobile menu -->
+
+
+
+							<!-- navbar : navigation -->
+							<ul class="navbar-nav fs-6">
+
+								<li class="order-2 order-lg-1 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/people/all/asc">
+										নাগরিক									</a>
+
+								</li>
+								<li class="order-1 order-lg-2 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/qna/home">
+										জিজ্ঞাসা									</a>
+
+								</li>
+								
+								<li class="order-1 order-lg-2 nav-item">
+									<a class="nav-link" href="https://www.dhakatc.com/travel/home">
+										ভ্রমণ									</a>
+								</li>
+								
+								<li class="order-1 order-lg-2 nav-item">
+									<a class="nav-link" href="https://www.dhakatc.com/business/industry/asc">
+										বিজনেস									</a>
+								</li>
+                                                                <li class="order-1 order-lg-2 nav-item">
+									<a class="nav-link" href="https://www.dhakatc.com/services/home">
+										সার্ভিস									</a>
+								</li>
+								<li class="order-1 order-lg-2 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/market/home">
+										বাজার									</a>
+
+								</li>
+                                                                 
+
+								<!--logo : hidden on mobile--> 
+								<li class="order-1 order-lg-3 nav-item px-4 d-none d-lg-inline-block">   
+									<a href="https://www.dhakatc.com/my/town" class="nav-link py-2 d-block">
+										<!--<img src="https://cdn64.thinkr.cloud/uploads/images/town-center/logo6.png" width="152" height="72" alt="...">-->
+										<!--<img src="https://res.cloudinary.com/localtech/image/upload/v1695026309/town-center.net/town-centers/dhaka/common/Dhaka-T-C-2.png" width="152"  alt="...">-->
+										<img src="https://res.cloudinary.com/localtech/image/upload/v1695026309/town-center.net/town-centers/dhaka/common/Dhaka-T-C-2.png" width="152"  alt="...">
+                                                                                
+									</a>
+								</li>
+
+								<li class="order-3 order-lg-3 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/info/localbus/all">
+										তথ্য									</a>
+
+								</li>
+
+								<li class="order-3 order-lg-3 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/edu/home">
+										এডুকেশন									</a>
+
+								</li>
+
+
+								<li class="order-4 order-lg-4 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/career/home">
+										ক্যারিয়ার									</a>
+
+								</li>
+								<li class="order-4 order-lg-11 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/news/home">
+										নিউজ									</a>
+
+								</li>
+								<li class="order-4 order-lg-11 nav-item">
+
+									<a class="nav-link" href="https://www.dhakatc.com/stories/home">
+										স্টোরিজ									</a>
+
+								</li>
+								<li class="order-4 order-lg-12 nav-item">
+
+									
+                                                                    <a class="nav-link" href="https://www.dhakatc.com/wall/home">
+										ওয়াল									</a>
+
+								</li>
+
+
+								<!-- social icons : mobile only -->
+								<li class="nav-item d-block d-sm-none text-center mb-4">
+
+									<h3 class="h6 text-muted">Follow Us</h3>
+
+										<!-- facebook -->
+									<a href="https://www.facebook.com/towncenter" class="btn btn-sm btn-facebook transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+										<i class="fi fi-social-facebook"></i> 
+									</a>
+
+									<!-- twitter -->
+									<a href="#" class="btn btn-sm btn-twitter transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+										<i class="fi fi-social-twitter"></i> 
+									</a>
+
+									<!-- linkedin -->
+<!--									<a href="#" class="btn btn-sm btn-linkedin transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+										<i class="fi fi-social-linkedin"></i> 
+									</a>-->
+
+									<!-- youtube -->
+									<a href="https://www.youtube.com/@town-center" class="btn btn-sm btn-youtube transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+										<i class="fi fi-social-youtube"></i> 
+									</a>
+
+								</li>
+
+
+							</ul>
+							<!-- /navbar : navigation -->
+
+
+						</div>
+
+
+
+
+
+						<!-- OPTIONS -->
+						<ul class="list-inline list-unstyled mb-0 d-flex align-items-end">
+                                                    <!--<li>Country List</li>-->
+						</ul>
+						<!-- /OPTIONS -->
+
+
+
+					</nav>
+
+				</div>
+				<!-- /Navbar -->
+
+			</header>
+
+			<!-- /Header -->
+
+
+
+			<!-- COVER 
+				data-sow-slideshow="..."
+				data-sow-slideshow-xs="..."		(smaller, mobile devices)
+			 -->
+                         <!--https://res.cloudinary.com/localtech/image/upload/v1667752226/town-center.net/common/world.webp-->
+			<div class="section position-relative sow-util-slideshow  d-middle justify-content-start overlay-dark overlay-opacity-6 mb-0" 
+				data-sow-slideshow-interval="8000" 
+				data-sow-slideshow-fade-delay="2000" 
+				data-sow-slideshow="
+                                       
+                                       https://res.cloudinary.com/localtech/image/upload/v1695497452/dhaka.town-center.net/common/dhaka-tc-bg2.jpg
+				">
+                            
+                            <div class="position-relative  z-index-2 container">
+                                <a href="https://www.dhakatc.com/my/town" class="nav-link py-2 d-block d-sm-none d-flex justify-content-center">
+                                    <img src="https://res.cloudinary.com/localtech/image/upload/v1695021782/town-center.net/town-centers/dhaka/common/Dhaka-T-C.png" width="152" alt="...">
+                                </a>
+                                <!--<hr class="text-info">-->
+                                <!--<h1 class="text-info text-center">Country List</h1>-->
+                            </div>                            
+                            
+                            
+                             
+				 
+ 
+
+				<svg class="position-absolute bottom-0 mb--n1 left-0 right-0 z-index-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 114.5">
+					<path fill="#f8f9fa" d="M0,0L0,0c725.8,128.6,1460.1,129.4,2186.1,2.4L2200,0v114.5H0V0z"></path>
+				</svg>
+
+			</div>	
+			<!-- /COVER + SEARCH -->
+
+                        
+                        <!--<div class="bg-light mt-0 pt-0">-->
+                        <div class="section pt-3 bg-light">
+    <div class="container">
+        <div class="container pb-7">
+            <div class="row g-4">
+                <div class="col-lg-3 mb-2">
+                    
+<nav class="nav-deep nav-deep-light mb-1 shadow-xs shadow-none-md shadow-none-xs px-4 pb-3 p-0-md p-0-xs rounded">
+    <!-- mobile trigger : categories -->
+    <button class="clearfix btn btn-toggle btn-sm w-100 text-align-left shadow-md border rounded mb-1 d-block d-lg-none" data-bs-target="#nav_responsive" data-toggle-container-class="d-none d-sm-block bg-white shadow-md border animate-fadein rounded p-3">
+        <span class="group-icon px-2 py-2 float-start">
+            <i class="fi fi-bars-2"></i>
+            <i class="fi fi-close"></i>
+        </span>
+
+        <span class="h5 py-2 m-0 float-start">
+তথ্য-সেবা (ঢাকা)        </span>
+    </button>
+
+    <!-- desktop only -->
+    <h5 class="py-3 m-0 d-none d-lg-block">
+তথ্য-সেবা (ঢাকা)    </h5>
+
+
+    <!-- navbar : navigation -->
+    <ul id="nav_responsive" class="nav flex-column d-none d-lg-block">
+
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com/info/localbus/all"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">স্থানীয় বাস সার্ভিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com/info/intercitybus/all"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">আন্তঃজেলা বাস সার্ভিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com/info/launch/all"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">লঞ্চ/নৌযান সার্ভিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com/info/train/all"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">ট্রেন সার্ভিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com/info/policestation/all"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">পুলিশ স্টেশন</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">ফায়ার ব্রিগেড</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">হাসপাতাল / ক্লিনিক</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">পাসপোর্ট অফিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">শিক্ষা প্রতিষ্ঠান</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">অন্যান্য সরকারী অফিস</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">এতিমখানা</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">দাতব্য সংস্থা</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">পার্ক / উদ্যান</span></a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="https://www.dhakatc.com"><i class="fi fi-arrow-end m-0 smaller"></i><span class="px-2 d-inline-block">কমিউনিটি সার্ভিস</span></a></li>
+
+
+
+    </ul>
+
+</nav>
+
+                </div> 
+                <div class="col-lg-9 mb-5">
+                    <div id="cart-items">
+                        <!-- item header -->
+                        <div class="shadow-xs bg-white mb-4 p-3 rounded clearfix">
+                                <label class="mb-0">
+                                    <span class="h5 py-2 m-0 float-start"> স্থানীয় বাস সার্ভিস </span>
+                                </label>
+
+                                <div class="float-end position-relative mt-1 small">
+                                        <!--Order: &nbsp;--> 
+                                        <a href="#" class="text-primary text-decoration-none" data-bs-toggle="dropdown" aria-expanded="false">
+                                                Help  &nbsp; 
+                                                <i class="fi fi-arrow-down-slim smaller"></i>
+                                        </a>
+                                        <ul class="dropdown-menu border-0 mt-3 rounded fs-6">
+                                            <li class="dropdown-item ">
+                                                <a href="https://dhaka.town-center.net/about/us" class="text-muted small py-2  d-block">
+                                                    <img  src='https://res.cloudinary.com/localtech/image/upload/v1696657780/dhaka.town-center.net/help/info/localbus/help_search_localbus.jpg'>
+                                                </a>
+                                            </li>
+                                        </ul>
+
+                                        
+                                </div>
+
+<!--                                <hr>
+
+                                <h1 class="h5 mb-0">
+                                        247 location found
+                                </h1>-->
+
+                        </div>
+ 
+                        <!-- /item header -->                        <table id="localbus" class="display table table-bordered table-striped " style="width:100%">
+                            <thead>
+                                <tr>
+                                    <th>Bus </th>
+                                    <th>Information</th>
+                                </tr>
+                            </thead>
+                             
+                        </table>
+
+                    </div>
+                    
+                    <p class="pt-4"> 
+                        কোন তথ্যে ভুল থাকলে বা মিসিং থাকলে জানাতে পারেন - info@town-center.net
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>			<!-- Footer -->
+<footer id="footer" class="shadow-xs d-none d-sm-block ">
+    <div class="container">
+
+        <div class="row gutters-lg">
+
+            <!-- col 1 : contact -->
+            <div class="order-2 order-md-1 order-lg-1 col">
+
+                <div class="py-5 px-3 text-center">
+
+                    <h3 data-gfont="Courgette">Contact</h3>
+
+                    <div class="mb-4">
+
+                        <ul class="list-unstyled mb-0 mt-5 px-3">
+
+                            <li class="list-item py-2">
+
+                                <a href="tel:+01-555-5555" class="clearfix py-1 h5 mb-0 d-block fw-medium">
+                                    <!--123-123-123-123-->
+                                </a>
+
+                            </li>
+
+                            <li class="list-item py-2">
+
+                                <a href="mailto:info@town-center.net" class="clearfix py-1 h5 d-block fw-medium">
+                                    info@dhakatc.com
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+
+                        <!-- social -->
+                        <div class="clearfix"> 
+
+<!--                            <a href="https://www.facebook.com/towncenter" class="btn btn-sm btn-facebook transition-hover-top mb-2 rounded-circle text-white" rel="noopener" aria-label="facebook page">
+                                <i class="fi fi-social-facebook"></i> 
+                            </a>-->
+                            <a href="https://t.me/towncenterbd" class="btn btn-sm btn-facebook transition-hover-top mb-2 rounded-circle text-white" rel="noopener" aria-label="facebook page">
+                                <!--<i class="fi fi-telegram"></i>--> 
+                                    <svg width="39px" height="39px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">  
+                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.287 5.906c-.778.324-2.334.994-4.666 2.01-.378.15-.577.298-.595.442-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294.26.006.549-.1.868-.32 2.179-1.471 3.304-2.214 3.374-2.23.05-.012.12-.026.166.016.047.041.042.12.037.141-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8.154 8.154 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629.093.06.183.125.27.187.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.426 1.426 0 0 0-.013-.315.337.337 0 0 0-.114-.217.526.526 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09z"></path>
+                                    </svg>
+                            </a>
+
+<!--                            <a href="#" class="btn btn-sm btn-twitter transition-hover-top mb-2 rounded-circle text-white" rel="noopener" aria-label="twitter page">
+                                <i class="fi fi-social-twitter"></i>  
+                                
+                            </a>
+
+                            <a href="#" class="btn btn-sm btn-linkedin transition-hover-top mb-2 rounded-circle text-white" rel="noopener" aria-label="linkedin page">
+                                <i class="fi fi-social-linkedin"></i> 
+                            </a>-->
+
+                            <a href="https://www.youtube.com/@town-center" class="btn btn-sm btn-youtube transition-hover-top mb-2 rounded-circle text-white" rel="noopener" aria-label="youtube page">
+                                <i class="fi fi-social-youtube"></i> 
+                            </a>
+
+                        </div>
+                        <!-- /social -->
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MIDDLE : LOGO -->
+            <div class="order-1 order-lg-2 col-12 col-lg-4 mt-n3 bg-gradient-dark rounded-top d-flex flex-wrap align-items-center justify-content-center">
+
+                <div class="px-4 py-5 text-center">
+
+                    <!-- svg icon -->
+                    <!--								<div class="py-3">
+                                                                                            <svg width="50%" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-globe2" viewBox="0 0 16 16">  
+                                                                                                <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm7.5-6.923c-.67.204-1.335.82-1.887 1.855-.143.268-.276.56-.395.872.705.157 1.472.257 2.282.287V1.077zM4.249 3.539c.142-.384.304-.744.481-1.078a6.7 6.7 0 0 1 .597-.933A7.01 7.01 0 0 0 3.051 3.05c.362.184.763.349 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9.124 9.124 0 0 1-1.565-.667A6.964 6.964 0 0 0 1.018 7.5h2.49zm1.4-2.741a12.344 12.344 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332zM8.5 5.09V7.5h2.99a12.342 12.342 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.612 13.612 0 0 1 7.5 10.91V8.5H4.51zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741H8.5zm-3.282 3.696c.12.312.252.604.395.872.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a6.696 6.696 0 0 1-.598-.933 8.853 8.853 0 0 1-.481-1.079 8.38 8.38 0 0 0-1.198.49 7.01 7.01 0 0 0 2.276 1.522zm-1.383-2.964A13.36 13.36 0 0 1 3.508 8.5h-2.49a6.963 6.963 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667zm6.728 2.964a7.009 7.009 0 0 0 2.275-1.521 8.376 8.376 0 0 0-1.197-.49 8.853 8.853 0 0 1-.481 1.078 6.688 6.688 0 0 1-.597.933zM8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855.143-.268.276-.56.395-.872A12.63 12.63 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.963 6.963 0 0 0 14.982 8.5h-2.49a13.36 13.36 0 0 1-.437 3.008zM14.982 7.5a6.963 6.963 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008h2.49zM11.27 2.461c.177.334.339.694.482 1.078a8.368 8.368 0 0 0 1.196-.49 7.01 7.01 0 0 0-2.275-1.52c.218.283.418.597.597.932zm-.488 1.343a7.765 7.765 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"></path>
+                                                                                            </svg>
+                                                                                    </div>-->
+
+                    <!-- logo -->
+                    <div class="py-3">
+                            <!--<img height="60" src="https://cdn64.thinkr.cloud/uploads/images/logo/town-center-logo5.png" alt="...">-->
+                        <a href="https://www.dhakatc.com">
+                            <img height="100" src="https://cdn64.thinkr.cloud/uploads/images/town-center/logo6.png" alt="...">
+                        </a>
+                    </div>
+
+                    <!-- copyright -->
+                    <p class="fs-6">
+                        Powered by <a class='text-info' href='https://thinkr.cloud'>Thinkr Cloud</a>
+
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- col 2 : Opening -->
+            <div class="order-3 order-md-2 order-lg-3 col-12 col-lg-4">
+                <div class="py-5">
+                    <h3 class="text-center mb-5" data-gfont="">Town-Center</h3>
+                    <ul class="list-unstyled mb-0 px-3">
+                        <li class="list-item d-flex border-dashed border-dark-soft border-start-0 border-end-0 border-top-0 px-1 py-2">
+                            <div class="w-50"><a href='https://www.dhakatc.com/about/us'>About us</a></div>
+                            <div class="w-50 text-align-end"><a href='https://www.dhakatc.com/about/privacy'>Privacy Policy</a></div>
+                        </li>
+
+                        <li class="list-item d-flex border-dashed border-dark-soft border-start-0 border-end-0 border-top-0 px-1 py-2">
+                            <div class="w-50 "><a href='https://www.dhakatc.com/about/releasenotes'>Release Note</a></div>
+                            <div class="w-50 text-align-end"><a href='https://www.dhakatc.com/about/tos'>Terms of Service</a></div>
+                        </li>
+                        <li class="list-item d-flex border-dashed border-dark-soft border-start-0 border-end-0 border-top-0 px-1 py-2">
+                            <div class="w-50"><a href='https://www.dhakatc.com/about/roadmap'>Roadmap</a></div>
+                            <div class="w-50 text-align-end"><a href='https://www.dhakatc.com/about/cookie-policy'>Cookie Policy</a></div>
+                        </li>
+                        <li class="list-item d-flex border-dashed border-dark-soft border-start-0 border-end-0 border-top-0 px-1 py-2">
+                            <div class="w-50"><a href='https://www.dhakatc.com/subs/pricing'>Pricing</a></div>
+                            <div class="w-50 text-align-end"><a href='https://www.dhakatc.com/#'>.</a></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+<!-- /Footer -->
+<!-- Default Statcounter code for Dhaka TC
+https://www.dhakatc.com/ -->
+<script type="text/javascript">
+var sc_project=12934599; 
+var sc_invisible=1; 
+var sc_security="b6477b30"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/12934599/0/b6477b30/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+
+		</div>
+            <script src="https://cdn64.thinkr.cloud/app/template/default/assets/js/core.min.js"></script>       
+            <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+            <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+            <script src="https://www.dhakatc.com/app/template/default/assets/js/localbus.js?v=1"></script>
+        
+
+
+	</body>
+</html>
